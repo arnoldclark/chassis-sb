@@ -17,6 +17,6 @@
     "@storybook/addon-docs": "^9.1.13",
     "@storybook/html-vite": "^9.1.13",
     "classnames": "^2.5.1",
-    "storybook": "^9.1.13"
+    "storybook": "^9.1.17"
   }
 }
